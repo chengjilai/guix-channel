@@ -16,8 +16,8 @@
     (name "pi")
     (version "0.84.1")
     (source
-     (local-file (string-append (dirname (current-filename))
-                                "/../files/pi-bundle-" version ".tar.gz")
+     (local-file "pi-bundle-0.84.1.tar.gz"
+                                "pi-bundle.tar.gz")
                  "pi-bundle.tar.gz"))
     (build-system trivial-build-system)
     (arguments

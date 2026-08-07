@@ -6,6 +6,7 @@
 
 (define-module (pi)
   #:use-module (guix packages)
+  #:use-module (guix gexp)
   #:use-module (guix build-system trivial)
   #:use-module (guix licenses)
   #:use-module (gnu packages node))

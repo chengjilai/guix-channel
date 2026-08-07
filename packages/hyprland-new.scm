@@ -6,7 +6,7 @@
 (define-module (hyprland-new)
   #:use-module (guix packages)
   #:use-module (guix download)
-  #:use-module (guix git)
+  #:use-module (guix git-download)
   #:use-module (guix utils)
   #:use-module (gnu packages cpp)    ; hyprutils
   #:use-module (gnu packages wm))    ; hyprland (0.55.4, to inherit from)
